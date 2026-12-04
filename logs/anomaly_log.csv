@@ -1,0 +1,6 @@
+Timestamp,AnomalyType,ObservedRate_KBps,Threshold_KBps,Description
+2026-01-01 12:00:00.000,Incoming Spike,999.99,100.00,"Test spike event"
+2026-01-01 12:00:00.000,Incoming Spike,999.99,100.00,"Test spike event"
+2026-01-01 12:00:00.000,Incoming Spike,999.99,100.00,"Test spike event"
+2026-01-01 12:00:00.000,Incoming Spike,999.99,100.00,"Test spike event"
+2026-01-01 12:00:00.000,Incoming Spike,999.99,100.00,"Test spike event"
